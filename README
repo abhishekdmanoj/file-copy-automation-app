@@ -1,0 +1,19 @@
+# File copy automation script
+
+Simple python script that copies all the files from the source path to the destination path
+
+## Features
+
+- Automatically creates destination folders if it does not already exist
+
+- Copies files alone, nothing else
+
+## How to Run
+
+1. Must have Python
+2. Open terminal and run python copy_files.py
+3. Enter the paths when prompted
+
+## Requirements
+
+- Python (os, shutil modules)
